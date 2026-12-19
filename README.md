@@ -9,8 +9,8 @@ I'm a BCA student based in Varanasi, building practical analytics projects focus
 
 | # | Project | Tools | Status |
 |---|---------|-------|--------|
-| 1 | **Sales Analytics Dashboard** (200 Orders, Jan–Oct 2026) | Excel (Pivot Tables, Slicers, XLOOKUP, SUMIFS) | Uploading soon |
-| 2 | **Sales Orders SQL Analysis** | MySQL 8.0 | Uploading soon |
+| 1 | [Food Delivery Orders Analysis](food-delivery-analysis/) | MySQL 8.0 | Completed |
+| 2 | **Sales Analytics Dashboard** (200 Orders, Jan–Oct 2026) | Excel (Pivot Tables, Slicers, XLOOKUP, SUMIFS) | Uploading soon |
 | 3 | **Employee Salary Analysis** | Excel (Lookup, Conditional Formulas, Dashboard) | Uploading soon |
 
 ---
